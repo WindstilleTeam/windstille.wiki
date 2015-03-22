@@ -19,18 +19,17 @@ Another thing to consider is that dialog thus basically turns into a branching c
 Random syntax scribble, not to be taken serious at this point.
 <</note>>
 
-{{{
-(windstille-dialog
- (answers 
-  (id 0)
-  (answer (id 0)
-          (text "I don't think that is a good idea"))
-  (answer (id 1)
-          (text "I don't think so")
-          (trigger "script-trigger2.nut"))
-  (answer (id 2)  
-          (text "Fuck you")
-          (trigger "script-trigger.nut")))
+    (windstille-dialog
+     (answers 
+      (id 0)
+      (answer (id 0)
+              (text "I don't think that is a good idea"))
+      (answer (id 1)
+              (text "I don't think so")
+              (trigger "script-trigger2.nut"))
+      (answer (id 2)  
+              (text "Fuck you")
+              (trigger "script-trigger.nut")))
 
- )
-}}}
+     )
+

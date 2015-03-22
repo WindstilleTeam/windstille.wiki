@@ -1,23 +1,21 @@
 Windstille uses mostly standard GNU indention style, which is the default in Emacs:
 
-{{{
-void
-ClassName::function_name (float delta)
-{
-  value -= 10*delta;
-  
-  std::list<Player*>* lst = get_world ()->get_players ();
-
-  for (std::list<Player*>::iterator i = lst->begin (); i != lst->end (); ++i)
+    void
+    ClassName::function_name (float delta)
     {
-      if (fabs((pos - (*i)->get_pos ()).norm ()) < 20.0f)
+      value -= 10*delta;
+
+      std::list<Player*>* lst = get_world ()->get_players ();
+
+      for (std::list<Player*>::iterator i = lst->begin (); i != lst->end (); ++i)
         {
-          player_catched(*i);
-          remove();
+          if (fabs((pos - (*i)->get_pos ()).norm ()) < 20.0f)
+            {
+              player_catched(*i);
+              remove();
+            }
         }
     }
-}
-}}}
 
 The few exceptions are:
 
@@ -28,15 +26,13 @@ The few exceptions are:
 
 These can be achived with:
 
-{{{
-(setq indent-tabs-mode nil)
-(setq parens-require-spaces nil)
-(setq c-offsets-alist '((innamespace   . 0)
-                        (inline-open   . 0)
-                        (inline-close  . 0)
-                        (case-label    . 2)
-                        (inextern-lang . 0)))
-}}}
+    (setq indent-tabs-mode nil)
+    (setq parens-require-spaces nil)
+    (setq c-offsets-alist '((innamespace   . 0)
+                            (inline-open   . 0)
+                            (inline-close  . 0)
+                            (case-label    . 2)
+                            (inextern-lang . 0)))
 
 The whole indention thing can be fixed with a keypress in Emacs, so one shouldn't bother to much with trying to get it correct manually. Instead one should simply use the style that makes one most productive and if needed fix it up later.
 
@@ -50,8 +46,8 @@ Some notes about nameing convention:
 
 == Other things
 
-* external libraries go to {{{external/}}} not into the {{{src/}}} directory
-* code that can be reused by other projects (lisp, tinygettext, ...) shall be moved to {{{external/}}}
+* external libraries go to `external/` not into the `src/` directory
+* code that can be reused by other projects (lisp, tinygettext, ...) shall be moved to `external/`
 * complex hacks on external libraries are not allowed unless absolutely necessarry and well documented
 * each testable sub-module shall have test cases and examples
 * all interactive sub-modules shall have a visual demonstration reachable from the normal in-game menu

@@ -2,14 +2,14 @@
 This article needs an update.
 <</note>>
 
-{{{
+```
 Notes about blender models:
 
 - You can install the exporter by placing it in your $HOME/.blender/scripts
   directory. Best would be to create a symlink:
-  
+
      ln -s contrib/windstille_exporter.py $HOME/.blender/scripts
-     
+
 - 1 blender unit corresponds to 1 meter in game
   (32 pixels if you use the default 800x600 game resolution)
 - When looking at a character turned left from the side, coordinate axes are:
@@ -63,4 +63,4 @@ Notes about blender models:
     ws.x = blend.y
     ws.y = blend.z
     ws.z = blend.x )
-}}}
+```

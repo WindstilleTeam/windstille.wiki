@@ -20,13 +20,12 @@ The game will be designed around a current day dual analog gamepad such as can b
 
 == Face Button
 
-{{{
-                          ___ [ interact ]
-                    ,--. /
-                   |    |
-  [ run ] ___ ,--.  '--'  ,--.
-             |    |      |    | ___ [ crawl/duck / cancel ]
-              '--'  ,--.  '--'
-                   |    |
-                    '--' \__ [ jump / ok ]
-}}}
+                            ___ [ interact ]
+                      ,--. /
+                     |    |
+    [ run ] ___ ,--.  '--'  ,--.
+               |    |      |    | ___ [ crawl/duck / cancel ]
+                '--'  ,--.  '--'
+                     |    |
+                      '--' \__ [ jump / ok ]
+
