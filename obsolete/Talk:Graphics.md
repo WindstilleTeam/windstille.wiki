@@ -8,7 +8,7 @@ Created some animations for the hero - feedback welcomed...
 
 WalkCycle - [[http://esoteric.clanlib.org/~khirsch/windstille/Walk.avi|Walk.avi]]
 
-:The stride is a bit long for walking and the front leg makes an odd move when it is pulled forwards. Otherwise it great. 
+:The stride is a bit long for walking and the front leg makes an odd move when it is pulled forwards. Otherwise it great.
 
 Basic Stance, perhaps listening to someone - [[http://esoteric.clanlib.org/~khirsch/windstille/Stand.avi|Stand.avi]]
 

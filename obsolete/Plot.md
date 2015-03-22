@@ -12,11 +12,11 @@ We need plot to explain why the character is going from location A to location B
 
 Some sort of process will take place whereby we agree on which ideas to use and which not to use, which ideas require new engine functionality and which must be discarded because they are too ambitious, etc. Here is what has been tentatively decided so far, though any and all of this is still up for debate.
 
-## Overview ==
+## Overview
 
 In general windstille should have episodic character. That is each release will feature a new small episode of the heros live, similar to weekly TV soaps :) This should match the open source development style better than having a huge epic story in 1 big release.
 
-## Background ==
+## Background
 
 The game takes place in the distant future when mankind has developed faster than light travel and began colonizing the galaxy, building up industries and city on other planets. While some of those colonize live in wealth others have quickly run out of resources and are now struggling for survival. The game starts of in the later kind. Where the player takes the role of a yet nameless mercenary which is trying to make a living on one of those planets.
 
@@ -54,7 +54,7 @@ Player can now move around in the level to collect gems, ControllerDialog shows 
 
 (text runs out and the game fades over to the apartment of Jane, where Jane is just doing a VR training in her new powersuit)
 
-## Virtual Reality Training ==
+## Virtual Reality Training
 
 VR Training shows the player what actions are available and how to use
 them. It does this by guiding the player through a little course where
@@ -70,7 +70,7 @@ will explain the player what to do. A little meta-game control help window will 
 
 After movement training is over, the VR Training will switch over to weapon training, where the player has to grab a gun and use it to shoot a bunch of dummy targets (double-pyramids or something like that). Also available should be grenades, satchel charges and shield.
 
-## Back in Real World ==
+## Back in Real World
 
 (onces done with the training Jane takes a shower)
 
@@ -129,7 +129,7 @@ forest)
 Boss: "Ok Jane, this is as far as I can bring you, you have to make
 the rest on your own. I'll stay in contact."
 
-## Forest Action Sequence ==
+## Forest Action Sequence
 
 The forest is full of creatures, some/most hostile and agressive,
 nobody really knows where they did come from, but rumor is that they

@@ -8,7 +8,7 @@ While the [[Plot]] page goes already into the dialog and the details, this page 
 
 * 2426: colonization on Zeta-12 begins
 
-* 2434: multiple cities have been build on Zeta-12 
+* 2434: multiple cities have been build on Zeta-12
 
 * 2497: Jane is born
 

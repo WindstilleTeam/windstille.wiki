@@ -1,4 +1,4 @@
-Windstille is a 2D science fiction action adventure game currently under development. 
+Windstille is a 2D science fiction action adventure game currently under development.
 
 This page is the Windstille Development Wiki. it isn't editable by the general public. It is stored in [[http://subversion.tigris.org/ | SVN]] and only writable by developers, you can check it out via:
 

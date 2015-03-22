@@ -12,7 +12,7 @@ If people want to discuss the content of the Wiki they shall use the [[About | m
 
 While tilemaps are a classic building block of 2D games, they just didn't work out for what I had in mind. There is to much flexibility that is lost due to them and there are quite a few things that are made much harder, like slopes, AI reactions to the environment, etc.
 
-The level, in terms of graphics, will be a series of textures quads that can be freely placed. The collision geometry on the other side will be a series of line segments, this concept is called [[Navigation Mesh]]. When a player walks, he will follow those line segments instead of constantly checking a tilemap. This will lead to a kind of on-rails gameplay instead of a more freeform one. 
+The level, in terms of graphics, will be a series of textures quads that can be freely placed. The collision geometry on the other side will be a series of line segments, this concept is called [[Navigation Mesh]]. When a player walks, he will follow those line segments instead of constantly checking a tilemap. This will lead to a kind of on-rails gameplay instead of a more freeform one.
 
 Some code for this is in place and availabe in a test application, it is not hooked up into the game.
 
@@ -26,7 +26,7 @@ Vertex animation looked like and easy target and it kind of was, we have them im
 
 ## Story
 
-To much time was wasted on discussion about backstory and stuff and to little with things that could be turned into actual gameplay. A prototype level that demonstrates dialog and overall gameflow is therefore a priority. 
+To much time was wasted on discussion about backstory and stuff and to little with things that could be turned into actual gameplay. A prototype level that demonstrates dialog and overall gameflow is therefore a priority.
 
 ## Dialog
 
@@ -42,7 +42,7 @@ Another issue with Dialog is scripting, current dialog is heavily scripting base
 
 Flexlay, while usable and working, is based on an old version of ClanLib. This isn't all that good in the long run, since it limits the GUI quite a bit. Current plan is to rewrite the [[Editor]] and make a sandbox editor based on Gtkmm, that will allow to edit the levels in engine itself.
 
-= Prototypes
+# Prototypes
 
 In the past there was some confusion what the final goal actually is, to get this sorted out development shall focus on developing prototypes of key game mechanics and plenty of sketches of location.
 
@@ -56,7 +56,7 @@ ledge grabbing, etc. performated on the mesh.
 The shooting test shall demonstrate the shooting, the aiming with
 laser pointer, as well as flamethrower action.
 
-= Moving the goalpost
+# Moving the goalpost
 
 Windstille as shifted targets quite often, so its time to get things documented properly and tested properly in prototypes, so that the actual game can improve on a more constant basis, instead of randomly jump from one half finished tasks to another half finished one and thus end in an unfinished mess.
 

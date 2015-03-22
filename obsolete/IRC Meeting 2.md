@@ -24,7 +24,7 @@
 
 <grumbel> pifactorial: you want help with story, right?
 
-<quickflash> 89x128 
+<quickflash> 89x128
 
 <paxed> i'm just eyeballing, i probably won't have time to contribute much.
 
@@ -32,7 +32,7 @@
 
 <SpoonMeiser> I'm interested in helping
 
-<grumbel> Godrin: gave you svn access 
+<grumbel> Godrin: gave you svn access
 
 <grumbel> all those suggested helping with story I suggest to do a: wget -np -m http://pingus.seul.org/~grumbel/tmp/windstille-files/
 
@@ -246,7 +246,7 @@
 
 <pifactorial> like an organization?
 
-<quickflash> well the one girl can be, the competitor MatzeB 
+<quickflash> well the one girl can be, the competitor MatzeB
 
 <SpoonMeiser> isn't the story just that you're trying to make enough money to get out of there?
 
@@ -258,7 +258,7 @@
 
 <MatzeB> quickflash: well I typically find stories more interesting where the "evil"/"Black" side his hidden
 
-* SpoonMeiser slaps pifactorial 
+* SpoonMeiser slaps pifactorial
 
 <grumbel> pifactorial: the evil stuff is what those guys might run into later on
 
@@ -334,7 +334,7 @@
 
 <SpoonMeiser> well... compile at least
 
-<MatzeB> SpoonMeiser: svn diff 
+<MatzeB> SpoonMeiser: svn diff
 
 <MatzeB> SpoonMeiser: and send it to us
 
@@ -420,7 +420,7 @@
 
 <grumbel> SpoonMeiser: some of them might be happy where they are
 
-<quickflash> my error was with fonts jamesg382 
+<quickflash> my error was with fonts jamesg382
 
 <grumbel> SpoonMeiser: not everybody wants to live in all-happy StarTrek universe
 
@@ -808,7 +808,7 @@
 
 <pifactorial> @quickflash: Boss owns one of these companies
 
-<quickflash> our hero works as a bounty hunter for someone who owns a say junking company.  
+<quickflash> our hero works as a bounty hunter for someone who owns a say junking company.
 
 <grumbel> ruskie: its not linear, but not really non-linear either
 
@@ -952,7 +952,7 @@
 
 <pifactorial> physical therapy?
 
-<grumbel> pifactorial: 
+<grumbel> pifactorial:
 
 <grumbel> pifactorial: good idea
 
@@ -1414,7 +1414,7 @@
 
 <MatzeB> as long as you link to them it shouldn't matter I assume...
 
-<grumbel> SpoonMeiser: windstille one is probally better, since thats where peoples focus is 
+<grumbel> SpoonMeiser: windstille one is probally better, since thats where peoples focus is
 
 <quickflash2> anything else to discuss?
 
@@ -1578,7 +1578,7 @@
 
 <MatzeB> frame animations are missing from what I see?
 
-<grumbel> yep, animation are missing 
+<grumbel> yep, animation are missing
 
 <netsrot> What did he say in rec1.ogg?
 
@@ -1656,7 +1656,7 @@
 
 <MatzeB> yes should be no big problem
 
-<MatzeB> cu PauloMorfeo 
+<MatzeB> cu PauloMorfeo
 
 <pifactorial> I'm gone
 

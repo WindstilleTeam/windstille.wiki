@@ -77,11 +77,11 @@ Channel: #windstille
 
 <jamesg> So at least to start with we have quite a few people then.
 
-<WolfgangB> grumbel, yes, i can do some programming. 
+<WolfgangB> grumbel, yes, i can do some programming.
 
 <grumbel> http://windstille.berlios.de/wiki/index.php/Jobs has some tasks available
 
-<WolfgangB> okay, i learnd something about blender in lincity 
+<WolfgangB> okay, i learnd something about blender in lincity
 
 <WolfgangB> but it will look like the placeholder images :)
 
@@ -225,7 +225,7 @@ Channel: #windstille
 
 <grumbel> if somebody could explain me how to encode videos in linux that actually work that would be helpfull...
 
-<grumbel> stuff that mplayer produces is seldomly usable 
+<grumbel> stuff that mplayer produces is seldomly usable
 
 <jamesg> encode them in a less advanced format - MPEG4 is all well and good but support varies
 
@@ -251,7 +251,7 @@ Channel: #windstille
 
 <grumbel> the other will be girl in powersuit and thus more strength, faster, higher jumps, etc.
 
-<grumbel> without the powersuit will be more or less an adventure mode, one where you walk around, buy stuff, talk to people 
+<grumbel> without the powersuit will be more or less an adventure mode, one where you walk around, buy stuff, talk to people
 
 <grumbel> maybe infiltrate some factory, sneak around and such
 
@@ -347,7 +347,7 @@ Channel: #windstille
 
 <grumbel> so first step would be to get the virtual environment ready, add doors, scripting, dialog
 
-<grumbel> then start creating the city 
+<grumbel> then start creating the city
 
 <jamesg> OK
 
@@ -421,7 +421,7 @@ Channel: #windstille
 
 <grumbel> after that he leaves the VR, walk a bit around in his apartment, gets phonecall and is called over to a bar in the city
 
-<grumbel> where he then gets the first mission assigned 
+<grumbel> where he then gets the first mission assigned
 
 <quickflash> http://esoteric.clanlib.org/~khirsch/windstille/Run.avi
 
@@ -433,7 +433,7 @@ Channel: #windstille
 
 <grumbel> quickflash: that run needs quite a bit more work, arm position is wrong, hands should be much higher
 
-<grumbel> not enough up/down of the whole body 
+<grumbel> not enough up/down of the whole body
 
 <grumbel> and the leg makes an unnatural quick leap forward
 
@@ -457,7 +457,7 @@ Channel: #windstille
 
 <grumbel> btw. one can zoom in and out with a/o in windstille at the moment
 
-<grumbel> F10 toggles fps 
+<grumbel> F10 toggles fps
 
 <grumbel> F11 toggles fullscreen
 
@@ -501,7 +501,7 @@ Channel: #windstille
 
 <WolfgangB> no. maybe i had just bed luck choosing the presentations, but most of them were not that interesting :(
 
-<WolfgangB> but i got a community ticket  so I can't really complain. 
+<WolfgangB> but i got a community ticket  so I can't really complain.
 
 <egore> WolfgangB: hehe. Did you see the X.org presentation?
 
@@ -515,7 +515,7 @@ Channel: #windstille
 
 <egore> right, that looked great :D
 
-<WolfgangB> grumbel, Of course you missed the LinCity-NG meeting. 
+<WolfgangB> grumbel, Of course you missed the LinCity-NG meeting.
 
 <WolfgangB> ok, that was not an official event on linuxtag
 

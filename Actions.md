@@ -2,9 +2,9 @@
 
 The game has basically 3 different control modes, one is with the powersuit, one is for player without the powersuit and a seperate mode is there for the player with his weapon equiped without the powersuit.
 
-The diagram on the right shows all the actions and how they relate to each other. 
+The diagram on the right shows all the actions and how they relate to each other.
 
-<<image href="images/actions.png" src="images/actions-small.png"  title="Source for this file is actions.dia">>
+![Source for this file is actions.dia](images/actions.png)
 
 ## Moving around without a gun / Adventure Mode
 
@@ -33,7 +33,7 @@ We might have seperate walk and run actions (basically like in Super Mario), don
 
 ### Hang
 
-{{ http://windstille.berlios.de/images/posing4.jpg }} 
+{{ http://windstille.berlios.de/images/posing4.jpg }}
 
 ### Climb
 

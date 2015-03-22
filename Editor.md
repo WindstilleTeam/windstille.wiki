@@ -20,7 +20,7 @@ In addition to just the structure, the TreeView will also provide ways to manipu
 
 ### Example
 
-Type | Name |  Visible 
+Type | Name |  Visible
 * (sector) | Sector | [X]
 ** (sprite) | Train [X]
 *** (psys) | Smoke [X]
@@ -50,7 +50,7 @@ The editor will likely be based on Gtkmm.
 
 ## Flexlay
 
-[[http://flexlay.berlios.de/|Flexlay]] is the old Windstille editor and so far still somewhat functional for the current tile based maps. 
+[[http://flexlay.berlios.de/|Flexlay]] is the old Windstille editor and so far still somewhat functional for the current tile based maps.
 
 ## Animation
 

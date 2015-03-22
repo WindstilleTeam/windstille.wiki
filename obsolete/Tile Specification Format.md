@@ -8,7 +8,7 @@ The tile file, ie. the tile which defines which graphics are used for a tile, if
 They should not support:
 
 * support for the different graphics layers (color/light/highlight) turned out to be more throuble then good so it got removed, instead you should be able to place a complete tilemap on the highlight layer.
- 
+
 Below is what we currently have, more or less, its far from final.
 
 {{{
@@ -18,7 +18,7 @@ Below is what we currently have, more or less, its far from final.
    (tilegroup
      (name "Virtual Reality")
      (tiles  31 30 114 ...))
- 
+
    ;; The given image is cut into 32x32 grid, 'ids' gives which ids are assigned to
    ;; which grid piece, 'colmap' specfies the same for the collision properties.
    ;; This would not support animations, but it shouldn't be a problem for the most
@@ -34,12 +34,12 @@ Below is what we currently have, more or less, its far from final.
           (ids 0 1 2
                3 4 5
                6 7 8)
-          ;; Collision information for tiles in the images (number is a bitmask)  
+          ;; Collision information for tiles in the images (number is a bitmask)
           (colmap
               0 0 1
               0 0 1
               1 1 1))
-  
+
    ;; Sprite based tiles, used for animation (not yet handled by the engine)
    (tile
      (id 13)

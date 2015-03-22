@@ -1,6 +1,6 @@
 A Prefab ist a pre-fabricated game-object or a group prefabricated game-objects. The purpose of a Prefab is to easily place a multiple component object. For example a trashcan might consists of both a sprite, a gameobjects which represent a few flies that fly around it and some other items. So job of a prefab would know we to encapsule this complex object and offer it to the user in the level editor as a single easy to use object.
 
-## Prefab Definition Files ==
+## Prefab Definition Files
 
 All prefab need to be defined in a file so that the editor can find out which are available and how they should be represented in the level editor.
 

@@ -5,7 +5,7 @@ There are three default tilemaps, 'foreground', 'background' and 'interactive'. 
  (windstille-sector
    (name  "City")
    (music "foo.ogg")
- 
+
    (objects
      (tilemap (name "forground")
               (x-offset 50)
@@ -16,7 +16,7 @@ There are three default tilemaps, 'foreground', 'background' and 'interactive'. 
               (paralax-y 0.5)
               (data 1 0 12 0 0 0 0 0 ....)
       )
-   
+
      (box (pos 10 20))
      (enemy (pos 10 20)
             (energy 50)))

@@ -47,7 +47,7 @@ A Navigation Mesh is a graph and consists of edges and nodes, the file that is u
 
 A node is an object that has a `position` and an `id` by which it can be identified, in addition it shall have a symbolic `name` by which scripts can access and manipulate it.
 
-    class Node 
+    class Node
     {
       int      id;   // unique id
       string   name; // symbolic name

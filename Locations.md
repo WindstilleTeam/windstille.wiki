@@ -1,4 +1,4 @@
-Windstille will have basically two kinds of areas, one is the city, in which one can move around by train or other means, and the other are the outdoor areas which will be reachable mainly by shuttle. 
+Windstille will have basically two kinds of areas, one is the city, in which one can move around by train or other means, and the other are the outdoor areas which will be reachable mainly by shuttle.
 
 The outdoor areas will mostly feature powersuit gameplay and revolve around mines, cave and other underground locations that will allow some room for vertical exploration.
 
@@ -41,7 +41,7 @@ Will contain trees, and maybe some swamp or something too. The idea seems to be 
 
 Both man made mines and natural caves. Quite possibly it will contain some robots of various sorts for bad guys, perhaps also spiders.
 
-= Artworks
+# Artworks
 
 Miscellaneous artworks of possible locations, these are just for
 inspiration, not for exact implementation.

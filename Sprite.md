@@ -1,6 +1,6 @@
 A Sprite is a simple nimated image. A Sprite can have multiple actions. Both PNG and JPG formatse for images are supported.
 
-= C++ Specification:
+# C++ Specification:
 
     SpriteAction:
       std::string name;
@@ -11,7 +11,7 @@ A Sprite is a simple nimated image. A Sprite can have multiple actions. Both PNG
     SpriteData:
       SpriteAction[] actions;
 
-= File Format - `*.sprite`
+# File Format - `*.sprite`
 
     (sprite
       (action
