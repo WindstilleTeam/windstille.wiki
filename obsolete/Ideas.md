@@ -1,21 +1,21 @@
 ### Advanced Lighting
 
-As mentioned in the HP forum thread, perhaps lighting similar to [[http://www.mechanicalcat.net/tech/ld48/6/bluescrn/diary|FUBAR]], a game entered in a 48 hour programming competition (so it can't be that difficult) might add a lot of atmosphere.  Files [[http://www.mechanicalcat.net/tech/ld48/6/bluescrn|available here]].  I think it needs Windows, but obviously the lighting logic will be portable.
+As mentioned in the HP forum thread, perhaps lighting similar to [FUBAR](http://www.mechanicalcat.net/tech/ld48/6/bluescrn/diary), a game entered in a 48 hour programming competition (so it can't be that difficult) might add a lot of atmosphere.  Files [available here](http://www.mechanicalcat.net/tech/ld48/6/bluescrn).  I think it needs Windows, but obviously the lighting logic will be portable.
 
--- [[User:Charlieg|charlieg]] 14 Jul 2005
+-- [charlieg](User:Charlieg) 14 Jul 2005
 
 ### Fist Fights
 
 The game is meant to take place on a rough outerspace colonie on a distant planet, so its more or less natural that conflict arises at times, a bit of fist fighting could help resolve that. The fight system should probally implemented as a mix of something like having a uppercut, a face punch and a belly punch and a block (in form of high, middle, low), either the animation itself should give hints on the oponents actions or DDR/Viewtiefull Joe like explizit markers.
 
--- [[User:Grumbel|Grumbel]] 17:07, 2 Jul 2005 (BST)
+-- [Grumbel](User:Grumbel) 17:07, 2 Jul 2005 (BST)
 
-:Anybody played [[http://openmortal.sourceforge.net/|OpenMortal]]?  Is that excessive, or kind of what you have in mind?
-:--[[User:Pifactorial|Pifactorial]] 16:13, 4 Jul 2005 (BST)
+:Anybody played [OpenMortal](http://openmortal.sourceforge.net/)?  Is that excessive, or kind of what you have in mind?
+:--[Pifactorial](User:Pifactorial) 16:13, 4 Jul 2005 (BST)
 
 ::I haven't played OpenMortal, but I played MortalKombat, StreetFighter, KillerInstinct and the like, but no, thats not what I have in mind. I want something simpler and more mini-game like, more along the fights you get might get in some NHL titel (those EA Sports icehockey games), Indiana Jones or (even so thats kind of a different best) Zelda, ie. stuff where you can block, punch and maybe dodge but not much more. This should really just be for a little fight in the bar or so. No ground breaking boss fight.
 
-::-- [[User:Grumbel|Grumbel]] 23:04, 5 Jul 2005 (BST)
+::-- [Grumbel](User:Grumbel) 23:04, 5 Jul 2005 (BST)
 
 ### Traveling between Planets
 Traveling between Planets should happen in this:
@@ -24,7 +24,7 @@ http://pingus.seul.org/~grumbel/tmp/windstille-shuttle.png
 
 shuttle. A smaller dropship might be used to carry the player from one mission to the next
 
--- [[User:Grumbel|Grumbel]] 17:07, 2 Jul 2005 (BST)
+-- [Grumbel](User:Grumbel) 17:07, 2 Jul 2005 (BST)
 
 
 ## Backgroundstory Ideas
@@ -40,9 +40,9 @@ The collonie will mine some minerals. One idea could be that these minerals coul
 
 Every few weeks/month a cargo ship comes and collects the minerals:
 
-[[http://clanlib.org/~grumbel/testrepo/4e33a6db520bc12e4b1a5bfa4a5f918c/renders/0d46b68a4f2e87b0c402132c8089a70b.jpg|Cargo Ship]]
+[Cargo Ship](http://clanlib.org/~grumbel/testrepo/4e33a6db520bc12e4b1a5bfa4a5f918c/renders/0d46b68a4f2e87b0c402132c8089a70b.jpg)
 
--- [[User:Grumbel|Grumbel]] 20:09, 2 Jul 2005 (BST)
+-- [Grumbel](User:Grumbel) 20:09, 2 Jul 2005 (BST)
 
 ### Some History
 
@@ -79,7 +79,7 @@ Mineral deposits secured(so far): gold, silver, platinum, uranium and an unknown
 
 ---CONFIDENTIAL---
 
---[[User:Ruskie|Ruskie]] 16:26, 3 Jul 2005 (BST)
+--[Ruskie](User:Ruskie) 16:26, 3 Jul 2005 (BST)
 
 ### Different History - Different Plot-take
 
@@ -107,11 +107,11 @@ I'm sure we can add more to this.  Just think of little backstories that can int
 
 For episodic purposes, in the end we can basically state that the planet is mined out, so Jane and Yagor take off to find somewhere else to live...
 
---[[User:Quickflash|quickflash]] 06:55, 4 Jul 2005 (BST)
+--[quickflash](User:Quickflash) 06:55, 4 Jul 2005 (BST)
 
 Grammar and spelling improvements.  The story is good, although needs a little more scientific checking (do magnetic fields interfere with radio waves?) and the species needs further development.  Could also do with moving from a conjecture tone to something more solid.  Currently the story is asking to be agreed with, rather than being told.  Also probably should go on a separate page.
 
---[[User:Charlieg|charlieg]] 14 Jul 2005
+--[charlieg](User:Charlieg) 14 Jul 2005
 
 ### Backstory, Round III
 '''Just started throwing this together:'''
@@ -125,7 +125,7 @@ Later, with the gold rush, Boss split off and formed his own mining company on t
 Although all of Boss' employees had abandoned him, Jane stayed loyal.  Instead of joining another mining company, she started to hire herself out as a mercenary to earn money, in hopes of rebuilding Boss' business.
 
 
---[[User:Pifactorial|Pifactorial]] 12:27, 4 Jul 2005 (BST)
+--[Pifactorial](User:Pifactorial) 12:27, 4 Jul 2005 (BST)
 
 ### IRC-Discussion
 {{{
@@ -257,7 +257,7 @@ Blinking Overlay: To climb, press Jump and Up together
 
 ...
 
---[[User:Mdgeorge|Mdgeorge]] 20:50, 4 Jul 2005 (BST)
+--[Mdgeorge](User:Mdgeorge) 20:50, 4 Jul 2005 (BST)
 
 ## Enemy Ideas
 ### Swarm Enemies
@@ -363,18 +363,18 @@ Boss: "Ok Jane, this is as far as I can bring you, you have to make the rest on 
 : 1. Only Americans say "niner". If an American is doing the voice over of Jane, then OK, but otherwise it's just a pointless Americanism
 : 2. I don't know about using the word "bastard" - I guess I don't really mind, it just swearing in a game almost always makes it looks more childish than more adult
 : 3. I hate the phrase "Have you know honor?", noone in real life would ever say that, ever, it sounds like Fantasy-RPG-talk.
-: -- [[User:James Gregory|James Gregory]] 22:43, 5 Aug 2005 (BST)
+: -- [James Gregory](User:James Gregory) 22:43, 5 Aug 2005 (BST)
 
 I never realized the niner thing (Being an American) though I do think it's more natural to say things like, 'triple-three', rather than simply stating the numbers.  I tend to agree with the stance on cursing (That it can come across as juvenile), unless it's pulled off naturally (Again, being an American, cursing to me lends an air of realism, but it can easily be ditched).  The 'have you no honor' line is crud, I agree, but I thought the idea of a certain disdain between miners and mercs would be interesting and I could think of no way to prompt the miner's response (Which I like).  Perhaps just a simple, "Don't you care?" to which the miner could respond, "You kill people for money and you're lecturing me on morals?"  (Though it'd need to be modified idiomatically--that doesn't sound quite how I'd imagine a miner to speak)
 -Meeks
 
 ::Just a note - AFAIK "niner" was coined during WWII to avoid confusion with the German word "nein".  As of today, it is still the standard of the FAA and ICAO.
-::--[[User:Pifactorial|Pifactorial]] 11:55, 7 Aug 2005 (BST)
+::--[Pifactorial](User:Pifactorial) 11:55, 7 Aug 2005 (BST)
 
-:::I didn't know that, however, the fact that the dialog says "triple three" indicates that the dialog is casual, and not air-traffic-control speak. -- [[User:James Gregory|James Gregory]] 16:23, 7 Aug 2005 (BST)
+:::I didn't know that, however, the fact that the dialog says "triple three" indicates that the dialog is casual, and not air-traffic-control speak. -- [James Gregory](User:James Gregory) 16:23, 7 Aug 2005 (BST)
 
 :: Yep, I like it as well. I think the 'bastard' sounds fine in the context of a drunken miner, the honor-thing might be a bit over the top. Another thing, Bob should only be barkeeper and informant, not the one to pay, so 'we can't pay much' is wrong, should be Northern Star who pays.
-:: -- [[User:Grumbel|Grumbel]] 23:50, 5 Aug 2005 (BST)
+:: -- [Grumbel](User:Grumbel) 23:50, 5 Aug 2005 (BST)
 
 :Okay, I changed it around a bit (Kept the 'bastard' for now--I think that the actors will change the script in little ways when they think it doesn't sound natural, so it can get dropped if it sounds silly).  I thought about making it 'Sys-triple-zed-niner' just so we could get both sides of the Atlantic in on the action, but I dropped it.  It's a rather silly trick, but we should consider having different real-world accents for the various different in-game groups (In the way that all the officers in Star Wars were British).  Otherwise, just let me know a scene overview and I'll write the script for it.
 :-Meeks
@@ -383,7 +383,7 @@ I never realized the niner thing (Being an American) though I do think it's more
 : 1. "Staked out" is usually an almost-synonym for "being closely watched", yet here it is being used to mean something a bit different
 : 2. "Still, many more took their chances" should probably be "Still, many individuals took their chances" to differentiate what we are talking about in contrast to the organisations in the previous sentence
 : 3. "Most worlds were so barren, or dangerous, that whole colonies died out" - getting really nitpicky now, but the commas in the sentence seem unneccessary. If I say that sentence out loud I don't include any pauses. Perhaps "Most worlds were so barren or so dangerous that whole colonies died out"?
-: -- [[User:James Gregory|James Gregory]] 01:40, 7 Aug 2005 (BST)
+: -- [James Gregory](User:James Gregory) 01:40, 7 Aug 2005 (BST)
 
 :I like this version but I would like to add some comments.
 
@@ -407,8 +407,8 @@ I never realized the niner thing (Being an American) though I do think it's more
 
 :: I'm not so sure about points 1 and 3, it seems pretty good as it is to me.
 
-:: -- [[User:James Gregory|James Gregory]] 02:17, 7 Aug 2005 (BST)
+:: -- [James Gregory](User:James Gregory) 02:17, 7 Aug 2005 (BST)
 
-: Some comments about the intro text: I don't like Big Boom and Big Bust, just sounds wrong to me, probally better to not name those events or give them some more subtle names, something that doesn't jump out of the text so much. I also find the seperation in different classes far to strict, governments are by that time probally mostly the pets of the cooperations and guilds sounds too much fantasy-RPG. -- [[User:Grumbel|Grumbel]] 11:32, 7 Aug 2005 (BST)
+: Some comments about the intro text: I don't like Big Boom and Big Bust, just sounds wrong to me, probally better to not name those events or give them some more subtle names, something that doesn't jump out of the text so much. I also find the seperation in different classes far to strict, governments are by that time probally mostly the pets of the cooperations and guilds sounds too much fantasy-RPG. -- [Grumbel](User:Grumbel) 11:32, 7 Aug 2005 (BST)
 
 :My inspiration for the guilds was the Spacing Guild in Frank Herbert's Dune, so I think that the inclusion of that style of organization has a good, non-FRPG basis.  I also think that even if we decide corps are the superpowers, that there would still be governmental types and (Even if they are weaker than the corps) the people in the governments would still be different from corporate guys.  Maybe that's part of their characterization, too, in that government agents will act high and mighty but weild little real power, or constantly be superseded by corporate agents.  Finally, since this is a voice acting script, I feel it's necessary to iterate that the script is malleable, such that comma placement and individual word choice (And in some cases, whole phrases) can and should be adapted by the voice actor to whatever their interpretation of the character.  That said, it seems like people are comfortable with me writing the script (And providing editing commentary, which is welcome) so now I need to know what else needs to be written. -- Meeks

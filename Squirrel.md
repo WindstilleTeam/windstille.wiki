@@ -1,7 +1,7 @@
 This text gives a quick introduction to Squirrel, its not meant to be complete, just a quick reference of common use cases, for a more complete guide refer to the official documentation:
 
-* [[http://squirrel-lang.org/doc/squirrel2.html | Squirrel Reference Manual ]]
-* [[http://squirrel-lang.org/doc/sqstdlib2.html | Squirrel Standard Library ]]
+* [Squirrel Reference Manual ](http://squirrel-lang.org/doc/squirrel2.html)
+* [Squirrel Standard Library ](http://squirrel-lang.org/doc/sqstdlib2.html)
 
 ## Declaration
 

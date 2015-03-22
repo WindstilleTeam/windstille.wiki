@@ -6,7 +6,7 @@ Windstille has been in development for a long long time. However not all things 
 
 While Wikis are nice for some things, they can easily clog up with way to much redundant garbage if they aren't maintained properly. The user editability also leads to plenty of pointles discussion. To cut the noise down, to make it easier to reorganize things, to make it easier backup things and to make things less maintainance intensive, the Wiki got moved into SVN and is now generated offline.
 
-If people want to discuss the content of the Wiki they shall use the [[About | mailing list]] or [[About | IRC]].
+If people want to discuss the content of the Wiki they shall use the [mailing list](About) or [IRC](About ).
 
 ## Tilemaps
 

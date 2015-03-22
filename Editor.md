@@ -14,7 +14,7 @@ The basic interface will be similar to that of other game editor such as SuperTu
 
 ![editor2.png](images/editor2.png)
 
-The way objects connect to each other is represented in a simple tree, comparable to [[http://www.blender.org/development/release-logs/blender-235a/outliner/ | Blenders Outliner]]. At the root of the tree is the sector itself, while normal objects attach to it. Objects whose position shall be relative to another object, attach to the respective object (e.g. a door might attach to a train).
+The way objects connect to each other is represented in a simple tree, comparable to [Blenders Outliner](http://www.blender.org/development/release-logs/blender-235a/outliner/). At the root of the tree is the sector itself, while normal objects attach to it. Objects whose position shall be relative to another object, attach to the respective object (e.g. a door might attach to a train).
 
 In addition to just the structure, the TreeView will also provide ways to manipulate the object sorting, parenting as well as simply properties, like visibilty.
 
@@ -50,7 +50,7 @@ The editor will likely be based on Gtkmm.
 
 ## Flexlay
 
-[[http://flexlay.berlios.de/|Flexlay]] is the old Windstille editor and so far still somewhat functional for the current tile based maps.
+[Flexlay](http://flexlay.berlios.de/) is the old Windstille editor and so far still somewhat functional for the current tile based maps.
 
 ## Animation
 

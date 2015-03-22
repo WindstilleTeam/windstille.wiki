@@ -6,7 +6,7 @@ Windstille currently has frame based animations, these Sprites work well enough 
 
 > Just a proposed solution, not actually implemented at all.
 
-The idea is to basically do something similar to [[http://wiki.blender.org/index.php/Doc:Manual/Animation/Basic/Tools/Ipo_Curves_and_Keyframes | Blenders Ipo Curves]], which means that each objects parameter can be animated via a curve. In addition to that it might be benefitial to have more simplistic animation that just rotates a or moves a sprite.
+The idea is to basically do something similar to [Blenders Ipo Curves](http://wiki.blender.org/index.php/Doc:Manual/Animation/Basic/Tools/Ipo_Curves_and_Keyframes), which means that each objects parameter can be animated via a curve. In addition to that it might be benefitial to have more simplistic animation that just rotates a or moves a sprite.
 
     (animate-simple-relative-rotate
        (name "train-animation")

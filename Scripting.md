@@ -1,6 +1,6 @@
 > Needs update, specifically on how script functions get exported, on how scripts related to sectors, levels or dialog and on what scripting is used for.
 
-Windstille uses [[http://www.squirrel-lang.org/|Squirrel]] for scripting. The full source code of it is included within the `external/SQUIRREL2/` subdirectory of Windstille's source and it is automatically built into the game. The `ScriptManager` is for most part responsible for actually running scripts.
+Windstille uses [Squirrel](http://www.squirrel-lang.org/) for scripting. The full source code of it is included within the `external/SQUIRREL2/` subdirectory of Windstille's source and it is automatically built into the game. The `ScriptManager` is for most part responsible for actually running scripts.
 
 C++ functions are exposed to scripts via the interface in the `scripting/` subdirectory. Miniswig, found in the `tools/miniswig` subdirectory, is a tool that creates wrapper functions to allow the interface functions to be called from squirrel. If you have bison and flex installed then miniswig will be built automatically and any changes you make to the scripting interface will automatically be added to the wrapper functions when you execute scons.
 
@@ -143,7 +143,7 @@ Current scripting handles sequential events just fine, but how to handle multipl
 
 ## VM Serialization
 
-Serialization of the VM is needed so that a savegame can continue at exactly the same point where it left. This however doesn't seem to be nativly supported by Squirrel. See this [[http://squirrel-lang.org/forums/thread/691.aspx | forum discussion]] or this [[http://squirrel-lang.org/forums/thread/1213.aspx | forum discussion]].
+Serialization of the VM is needed so that a savegame can continue at exactly the same point where it left. This however doesn't seem to be nativly supported by Squirrel. See this [forum discussion](http://squirrel-lang.org/forums/thread/691.aspx) or this [forum discussion](http://squirrel-lang.org/forums/thread/1213.aspx ).
 
 Possible solutions:
 
@@ -152,8 +152,8 @@ Possible solutions:
 * don't implemented exact saves and work with predefined savepoints that just restart scripts
 * roll our own scripting language
 * switch to something else:
-** [[http://www.lua.org | Lua]] in combination with [[http://lua-users.org/wiki/PlutoLibrary | Pluto]] (should support serialization)
-** [[http://www.stackless.com/ | Stackless Python]]  (should support serialization)
-** [[http://plib.sourceforge.net/psl/index.html | PSL: PLIB's Scripting Language]] (unknown)
-** [[http://www.somedude.net/gamemonkey/ | GameMonkey]] (unknown)
-** [[http://www.angelcode.com/angelscript/ | AngleScript]] (unknown)
+** [Lua](http://www.lua.org) in combination with [Pluto](http://lua-users.org/wiki/PlutoLibrary ) (should support serialization)
+** [Stackless Python](http://www.stackless.com/)  (should support serialization)
+** [PSL: PLIB's Scripting Language](http://plib.sourceforge.net/psl/index.html) (unknown)
+** [GameMonkey](http://www.somedude.net/gamemonkey/) (unknown)
+** [AngleScript](http://www.angelcode.com/angelscript/) (unknown)

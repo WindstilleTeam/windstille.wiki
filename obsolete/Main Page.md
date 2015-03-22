@@ -1,6 +1,6 @@
 Windstille is a 2D action adventure game released under the
-[[http://www.gnu.org/licenses/licenses.html#GPL|GPL]] and
-[[http://creativecommons.org/licenses/by-sa/3.0/|Creative Commmons]]
+[GPL](http://www.gnu.org/licenses/licenses.html#GPL) and
+[Creative Commmons](http://creativecommons.org/licenses/by-sa/3.0/)
 license, which basically means you can modify and redistribute it as
 you like, as long as you allow others to do the same with your
 released modifications.
@@ -12,10 +12,10 @@ look at the [[Jobs]] section to see if you might be able to help.
 * [[Rebirth]]
 * [[Overview]]
 * [[Getting Started]]
-* [[People|People involved with this project]]
+* [People involved with this project](People)
 * [[Roadmap]]
 * [[Design Discussion CheckList]]
-* [[Jobs|Jobs/Tasks]]
+* [Jobs/Tasks](Jobs)
 
 ## IRC Meetings
 
@@ -67,13 +67,13 @@ look at the [[Jobs]] section to see if you might be able to help.
 
 ## Links
 
-* [[http://windstille.berlios.de|Official Windstille Webpage]]
-* [[http://pingus.seul.org/~grumbel/tmp/windstille-files/|Windstille Sketches]] - directory full of tons of unsorted sketches and ideas
+* [Official Windstille Webpage](http://windstille.berlios.de)
+* [Windstille Sketches](http://pingus.seul.org/~grumbel/tmp/windstille-files/) - directory full of tons of unsorted sketches and ideas
 
 ## Contact
 
-* [[https://lists.berlios.de/mailman/listinfo/windstille-devel|Windstille-Devel mailinglist]] - discussion about the game development
-* [[https://lists.berlios.de/mailman/listinfo/windstille-commit|Windstille-Commit mailinglist]] - automatic mail from the Subversion repository
+* [Windstille-Devel mailinglist](https://lists.berlios.de/mailman/listinfo/windstille-devel) - discussion about the game development
+* [Windstille-Commit mailinglist](https://lists.berlios.de/mailman/listinfo/windstille-commit) - automatic mail from the Subversion repository
 * EMail: grumbel@gmx.de
 * IRC: irc://freenode.net/#windstille
 * ICQ: 59461927
