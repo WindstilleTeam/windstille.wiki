@@ -2,7 +2,7 @@ Windstille takes place in a planetary system some lightyears away from earth. Th
 
 ## Ensani
 
-<<thumbnail src="planet_ensani.jpg">>
+![planet_ensani.jpg](images/planet_ensani.jpg)
 
 A huge gas giant around which circle numerous smaller moons, one of which Nugani, which is habitable. It also has Saturn like rings around it.
 
@@ -26,7 +26,7 @@ Small drones are used for close up surveillance.
 
 ## Central
 
-<<thumbnail src="planet_central.jpg">>
+![planet_central.jpg](images/planet_central.jpg)
 
 A central very earth like planet, lots of water, very little land. Rich on natural resources. 
 
@@ -36,7 +36,7 @@ As the amount of habitatable land is rather small, cities are huge and crowded.
 
 ## Hoti
 
-<<thumbnail src="planet_hoti.jpg">>
+![planet_hoti.jpg](images/planet_hoti.jpg)
 
 A desert planet close to the sun. It features a very hot climate along with very long days (taking earth years, maybe decades or centuries) due to the planets slow rotation, which makes the pols the most attractive place to for habitates. A few collonist from the second wave settled down here. Solar power is available in abundance.
 

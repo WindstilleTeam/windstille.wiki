@@ -79,8 +79,8 @@ The game will not be sperated into normal levels, instead it will consist of 'se
 
 ## Animations
 
-<<thumbnail src="anim1.png">>
-<<thumbnail src="anim2.png">>
-<<thumbnail src="anim3.png">>
-<<thumbnail src="anim4.png">>
+![anim1.png](images/anim1.png)
+![anim2.png](images/anim2.png)
+![anim3.png](images/anim3.png)
+![anim4.png](images/anim4.png)
 

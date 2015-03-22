@@ -2,18 +2,18 @@ Different missions might require different special suits. When walking around th
 
 ## Powersuit
 
-<<thumbnail src="powersuit.jpg">>
+![powersuit.jpg](images/powersuit.jpg)
 
 A powered suit that is used in exploration missions and for combat. It is armored.
 
 ## Environmental Suit
 
-<<thumbnail src="environmental_suit.jpg">>
+![environmental_suit.jpg](images/environmental_suit.jpg)
 
 A lightweight suit that is used in exploration environments that lack oxygen.
 
 ## Deepsea Suit
 
-<<thumbnail src="deepsea_suit.jpg">>
+![deepsea_suit.jpg](images/deepsea_suit.jpg)
 
 A suit for exploring deep sea environments.

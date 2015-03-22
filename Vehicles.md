@@ -2,7 +2,7 @@
 
 ## Shuttle
 
-<<thumbnail src="smallshuttle.png">>
+![smallshuttle.png](images/smallshuttle.png)
 
 A small transporter that is used to bring Jane to her missions.
 
@@ -12,7 +12,7 @@ Public transportation that is used to move from one location in the city to the 
 
 ## Heavy Lifter
 
-<<thumbnail src="heavylifter.jpg">>
+![heavylifter.jpg](images/heavylifter.jpg)
 
 A large oil tanker-like cargo space ship, used to transport cargo between the planets.
 

@@ -23,7 +23,7 @@ Used for meeting some of the characters, perhaps you may go here for jobs, or wh
 
 ### Train station
 
-<<thumbnail src="location_trainstation.jpg">>
+![location_trainstation.jpg](images/location_trainstation.jpg)
 
 The Train station will be one of the main ways to move around in the city or between different cities.
 

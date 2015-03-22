@@ -1,4 +1,4 @@
-<<thumbnail src="pda.jpg">>
+![pda.jpg](images/pda.jpg)
 
 The PDA is a tool that can be used in the game to perform various functions, such as:
 

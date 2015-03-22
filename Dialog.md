@@ -1,9 +1,9 @@
-<<thumbnail src="dialog_old1.jpg" title="Old Dialog System">>
-<<thumbnail src="dialog_old2.jpg" title="Old Dialog System - Answer">>
+![dialog_old1.jpg" title="Old Dialog System](images/dialog_old1.jpg" title="Old Dialog System)
+![dialog_old2.jpg" title="Old Dialog System - Answer](images/dialog_old2.jpg" title="Old Dialog System - Answer)
 
 The old dialog system (see `DialogManager` and `Conversation`) was basically a JRPG like system, meaning you got a portrait and next to it some text. Answering to dialog was done by presenting a big wheel which contained the answers along with character thought at the bottom, this is basically the same thing as used by Dreamfall.
 
-<<thumbnail src="dialog_new.jpg" title="New Dialog System (mockup)">>
+![dialog_new.jpg" title="New Dialog System (mockup)](images/dialog_new.jpg" title="New Dialog System (mockup))
 
 The new dialog system (see `SpeechManager`) will change a few things, the big blocking dialog window will be replaced with a slick LucasArts adventure style speech 'bubbles' right over the character. This will allow more flexibility, such as overlapping dialog or dialog that is spoken by NPCs in the background. It should also make it easier to add voice acting later on, if that ever happens.
 

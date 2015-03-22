@@ -1,4 +1,4 @@
-<<thumbnail src="navigation_test.png">>
+![navigation_test.png](images/navigation_test.png)
 
 The Navigation Mesh is a graph structure that is used to represent the walkable area. Currently there exist a simple prototype in Windstille that is available from the main menu under **Navigation Test**.
 

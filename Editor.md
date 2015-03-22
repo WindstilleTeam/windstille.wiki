@@ -4,7 +4,7 @@ The Windstille Editor will follow a sandbox model. The engine shall be flexible 
 
 ## Interface
 
-<<thumbnail src="editor.png">>
+![editor.png](images/editor.png)
 
 The basic interface will be similar to that of other game editor such as SuperTux or Pingus. One notable exception is how the objects are organized, instead of a flat list, each object will have a parent object. Which allows both the grouping of objects as well as easier reuse of previous build objects (e.g. a train could be used in multiple sectors).
 
@@ -12,7 +12,7 @@ The basic interface will be similar to that of other game editor such as SuperTu
 
 > A Blender-like tree based Outliner proved to hard to use, due to the high object count, so the editor did fell back to a simple layered model, which seems good enough. Object parenting is provided as well.
 
-<<thumbnail src="editor2.png">>
+![editor2.png](images/editor2.png)
 
 The way objects connect to each other is represented in a simple tree, comparable to [[http://www.blender.org/development/release-logs/blender-235a/outliner/ | Blenders Outliner]]. At the root of the tree is the sector itself, while normal objects attach to it. Objects whose position shall be relative to another object, attach to the respective object (e.g. a door might attach to a train).
 
