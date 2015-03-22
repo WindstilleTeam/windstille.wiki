@@ -46,7 +46,6 @@ Both man made mines and natural caves. Quite possibly it will contain some robot
 Miscellaneous artworks of possible locations, these are just for
 inspiration, not for exact implementation.
 
-<<raw>>
 <a href="http://pingus.seul.org/%7Egrumbel/tmp/md5/8eb0bc520455b1c10179892c99eb76dc-apartment.jpg"><img src="http://pingus.seul.org/%7Egrumbel/tmp/md5/d8ed7efa7ea9d1f01cc31d2f5fbbbff2-apartment_thumb.jpg" /></a>
 <a href="http://pingus.seul.org/%7Egrumbel/tmp/md5/2b3ffef849f967393bae8a18152fd838-cave2.jpg"><img src="http://pingus.seul.org/%7Egrumbel/tmp/md5/4113fdcebe5f2638aa898f17f54f530d-cave2_thumb.jpg" /></a>
 <a href="http://pingus.seul.org/%7Egrumbel/tmp/md5/5ae72928cbfdf9f1dfb1c510ec6b2730-cave3.jpg"><img src="http://pingus.seul.org/%7Egrumbel/tmp/md5/3ba7bdc05d335ea8ae573d09446f5136-cave3_thumb.jpg" /></a>
@@ -72,4 +71,4 @@ inspiration, not for exact implementation.
 <a href="http://pingus.seul.org/%7Egrumbel/tmp/md5/3e8f42f5e8e15e11a56fcb0c6500915b-generator2.jpg"><img src="http://pingus.seul.org/%7Egrumbel/tmp/md5/a917354d443f7e23e7807ce097b5325d-generator2_thumb.jpg" /></a>
 <a href="http://pingus.seul.org/%7Egrumbel/tmp/md5/96ee128ba5d017f3ba5a1e46c199b35f-tunnel.jpg"><img src="http://pingus.seul.org/%7Egrumbel/tmp/md5/4b311eca4f0f5da7fde772bdacb93bae-tunnel_thumb.jpg" /></a>
 <a href="http://pingus.seul.org/%7Egrumbel/tmp/md5/d7f32bf6680ee8599c9a15663653e36d-vehicle.jpg"><img src="http://pingus.seul.org/%7Egrumbel/tmp/md5/6ef4cea35f797876d2e48ad367bf47ca-vehicle_thumb.jpg" /></a>
-<</raw>>
+

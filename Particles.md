@@ -128,7 +128,7 @@ speed of the emitted particles
 
 And here an older version of the example code in action:
 
-<<youtube src="q-9miRwcLwk">>
+[https://www.youtube.com/watch?v=q-9miRwcLwk]
 
 ## Other Particle Engines
 
