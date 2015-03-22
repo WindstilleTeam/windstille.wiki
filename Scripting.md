@@ -1,6 +1,4 @@
-<<note>>
-Needs update, specifically on how script functions get exported, on how scripts related to sectors, levels or dialog and on what scripting is used for.
-<</note>>
+> Needs update, specifically on how script functions get exported, on how scripts related to sectors, levels or dialog and on what scripting is used for.
 
 Windstille uses [[http://www.squirrel-lang.org/|Squirrel]] for scripting. The full source code of it is included within the `external/SQUIRREL2/` subdirectory of Windstille's source and it is automatically built into the game. The <<class>>ScriptManager<</class>> is for most part responsible for actually running scripts.
 
@@ -72,9 +70,7 @@ One disadvantage is that objects would no longer be equal, if one does `get_obje
 
 ## Background AI Scripts
 
-<<note>>
-Just an unfinished idea, not sure if and how exactly it can be implemented.
-<</note>>
+> Just an unfinished idea, not sure if and how exactly it can be implemented.
 
 The idea of a background AI script is that it runs in the background and lets characters do things. For example a script for the barkeeper that lets him walk from guest to guest and do a little cleanup at the bar might look like this:
 
@@ -112,9 +108,7 @@ This might work for such a simple script, but it not quite clear if and how this
 
 ## Syncronisation
 
-<<note>>
-Random idea, not sure how to implement or if at all
-<</note>>
+> Random idea, not sure how to implement or if at all
 
 Current scripting handles sequential events just fine, but how to handle multiple parallel ones?
 

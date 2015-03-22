@@ -1,6 +1,4 @@
-<<note>>
-Lots of stuff in here is out of date.
-<</note>>
+> Lots of stuff in here is out of date.
 
 ## Rocketlauncher
 

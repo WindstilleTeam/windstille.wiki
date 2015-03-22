@@ -1,6 +1,4 @@
-<<note>>
-Just some general thoughts on fighting, nothing specific to Windstille.
-<</note>>
+> Just some general thoughts on fighting, nothing specific to Windstille.
 
 Another World had a very interesting way to fight. You had a gun that you could charge, in three stages:
 

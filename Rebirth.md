@@ -1,6 +1,4 @@
-<<note>>
-The following text is written by Grumbel.
-<</note>>
+> The following text is written by Grumbel.
 
 Windstille has been in development for a long long time. However not all things went smoothly, so development died down more then a few times. So time to document a few things that went wrong in the past and how I intend to fix them.
 
@@ -22,9 +20,7 @@ Some support for Tilemaps might be kept, since they are somewhat useful to get a
 
 ## Vertex Animation
 
-<<note>>
-For the time being we might stick with Vertex animation, since they already work, but bone based animation is really the target.
-<</note>>
+> For the time being we might stick with Vertex animation, since they already work, but bone based animation is really the target.
 
 Vertex animation looked like and easy target and it kind of was, we have them implemented in the game. However the size of the files grew quicker then expected and a lot of flexibility is lost with vertex animation (i.e. no easy way to change clothes, no easy way to seperate animation from the mesh, etc.). Bone based animations are needed.
 

@@ -15,9 +15,7 @@ Another thing to consider is that dialog thus basically turns into a branching c
 
 ## Scripting Syntax
 
-<<note>>
-Random syntax scribble, not to be taken serious at this point.
-<</note>>
+> Random syntax scribble, not to be taken serious at this point.
 
     (windstille-dialog
      (answers 

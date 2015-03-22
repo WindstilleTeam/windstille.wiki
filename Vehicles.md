@@ -1,6 +1,4 @@
-<<note>>
-Need to add some pretty pictures here.
-<</note>>
+> Need to add some pretty pictures here.
 
 ## Shuttle
 

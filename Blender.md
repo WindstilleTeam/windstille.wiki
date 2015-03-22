@@ -7,9 +7,7 @@ There are plenty of ways to construct Blender models (`*.blend`) in a way that t
 
 ## Armatures
 
-<<note>>
-How to accomplish that, is not yet clear.
-<</note>>
+> How to accomplish that, is not yet clear.
 
 Armatures and character models should stay seperate. 
 

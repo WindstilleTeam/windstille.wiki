@@ -1,14 +1,10 @@
-<<note>>
-Could/should we do this in Blender with 3D meshes? Might be simpler then writing yet another animation system.
-<</note>>
+> Could/should we do this in Blender with 3D meshes? Might be simpler then writing yet another animation system.
 
 Windstille currently has frame based animations, these Sprites work well enough for organic things. However Windstille will feature plenty of mechanical things, doors, trains, etc. that aren't practical to do with sprite based animation. Therefore we need an animation system that is implemented on top of the frame based animation and allows moving those Sprites around.
 
 ## Animation Objects
 
-<<note>>
-Just a proposed solution, not actually implemented at all.
-<</note>>
+> Just a proposed solution, not actually implemented at all.
 
 The idea is to basically do something similar to [[http://wiki.blender.org/index.php/Doc:Manual/Animation/Basic/Tools/Ipo_Curves_and_Keyframes | Blenders Ipo Curves]], which means that each objects parameter can be animated via a curve. In addition to that it might be benefitial to have more simplistic animation that just rotates a or moves a sprite.
 

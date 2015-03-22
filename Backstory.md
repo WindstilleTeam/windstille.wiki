@@ -1,12 +1,10 @@
-<<note>>
-This is just a rough draft of a possible backstory, its not final and can be changed and adopted if necessary.
-<</note>>
+> This is just a rough draft of a possible backstory, its not final and can be changed and adopted if necessary.
 
-Windstille takes places a few hundred years in the future, but while the technology will be advanced, it will still be of the pre-singularity age. Human enhancement devices will be present, but not common place. AI will be present as well, but mainly act as an intuitive speech driven interface, not as robots with personalities. 
+Windstille takes places a few hundred years in the future, but while the technology will be advanced, it will still be of the pre-singularity age. Human enhancement devices will be present, but not common place. AI will be present as well, but mainly act as an intuitive speech driven interface, not as robots with personalities.
 
 ## 2025 - Landing on the Moon, again
 
-In preparation for the mission to Mars mankind planed a research mission to moon with the goal to setup a small colony 
+In preparation for the mission to Mars mankind planed a research mission to moon with the goal to setup a small colony
 
 ## 2032 - Landing on Mars
 
@@ -32,21 +30,21 @@ On their journey through the system the satelites produced some very detailed im
 
 One planet, called Central, seemed perfect for collonisation, it had already a very earthlike athmosphere and plenty of water, in fact it consists to nine tenth out of water, which meant it had only little land to offer, but that should be more then enough to get a colonie started. Later collonisation could then happen via city-ships and similar land-creating endevours. The land that was there should be enough for a few decades to come.
 
-The other was Hoti, it had an athmosphere, not breathable, but not toxic either, a simple oxygen masks should be enough to protect the population outside and inside the city there could be a decent athmosphere. 
+The other was Hoti, it had an athmosphere, not breathable, but not toxic either, a simple oxygen masks should be enough to protect the population outside and inside the city there could be a decent athmosphere.
 
-The last canditat was named Nugani, it was a moon close to the gas giant Ensani. 
+The last canditat was named Nugani, it was a moon close to the gas giant Ensani.
 
 ## 2220 - Collonisation
 
-The Longshot drones had collected information about the new system for many decades and it became clear that the system provided habitatable planets. Plans for collonisation where put into place. 
+The Longshot drones had collected information about the new system for many decades and it became clear that the system provided habitatable planets. Plans for collonisation where put into place.
 
 Along with those ships carriing the people, automatic ships where send that should handle the terraforming.
 
 ## 2263 - Collonisation - Phase 1
 
-The trip to Alpha Centauri took fourthy years. A handful of landing capsules where lost on entry, but that is probably to be expected on such a riski trip. 
+The trip to Alpha Centauri took fourthy years. A handful of landing capsules where lost on entry, but that is probably to be expected on such a riski trip.
 
-As planed the terraforming started. While the atmosphere wasn't toxic by itself, it lacked enough oxigen to sustain human settlements, so the first few decades where spend in environment suits or with oxigen masks. 
+As planed the terraforming started. While the atmosphere wasn't toxic by itself, it lacked enough oxigen to sustain human settlements, so the first few decades where spend in environment suits or with oxigen masks.
 
 ## 2312 - Terraforming
 
@@ -64,7 +62,7 @@ Unknown by the earth government, the company Red Star, had build a handful of co
 
 ## 2423 - Athmosphere on Nugani becomes breathable
 
-150 years after the terraforming had begone, Nugani become ready for human habitants. The oxigen levels still were not up to earth standards, so cities had some additional oxigen supply going, but one no longer suffocated in the plain athmosphere. 
+150 years after the terraforming had begone, Nugani become ready for human habitants. The oxigen levels still were not up to earth standards, so cities had some additional oxigen supply going, but one no longer suffocated in the plain athmosphere.
 
 The human settle ships arrive.
 
@@ -74,9 +72,9 @@ One collonisation ship gets shoot out of the sky by RedStar.
 
 ## 2425 - Touchdown - Colonization on Nugani begins
 
-In preparation to touchdown all humans in hibernation have been woken up, after all things could go wrong when entering the athmosphere and it might be important that they can evocuate the capsules fast enough. 
+In preparation to touchdown all humans in hibernation have been woken up, after all things could go wrong when entering the athmosphere and it might be important that they can evocuate the capsules fast enough.
 
-## 2434 - multiple cities have been build on Nugani 
+## 2434 - multiple cities have been build on Nugani
 
 
 
@@ -85,5 +83,3 @@ In preparation to touchdown all humans in hibernation have been woken up, after 
 
 
 ## 2517 - The main game begins
-
-

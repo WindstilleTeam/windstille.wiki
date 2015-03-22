@@ -1,6 +1,4 @@
-<<note>>
-This article needs an update.
-<</note>>
+> This article needs an update.
 
 ```
 Notes about blender models:

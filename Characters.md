@@ -1,6 +1,4 @@
-<<note>>
-The names are not final, chances are possible and likely.
-<</note>>
+> The names are not final, chances are possible and likely.
 
 ## Player (Jane)
 

@@ -1,7 +1,4 @@
-<<note>>
-Needs more focus on highlight, color and light layers. Some other stuff should be split off.
-<</note>>
-
+> Needs more focus on highlight, color and light layers. Some other stuff should be split off.
 
 To bring images on screen you have to execute drawing operations. There are several different types of drawing operations. Each of them depend on a number of parameters.
 
@@ -26,9 +23,7 @@ Draws a 2d bitmap (called Surface) on screen. Parameters:
 
 ## VertexArray
 
-<<note>>
-VertexArray is currently one of the main bottlenecks of Windstille, recreating it on every draw is way to expensive, an object that can be reused should be used instead.
-<</note>>
+> VertexArray is currently one of the main bottlenecks of Windstille, recreating it on every draw is way to expensive, an object that can be reused should be used instead.
 
 Executes a drawing command for opengl primiteves. (Typically used for GL_QUAD and GL_TRIANGLE)
 

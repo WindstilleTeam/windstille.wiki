@@ -1,6 +1,4 @@
-<<note>>
-Needs update
-<</note>>
+> Needs update
 
 The game has basically 3 different control modes, one is with the powersuit, one is for player without the powersuit and a seperate mode is there for the player with his weapon equiped without the powersuit.
 

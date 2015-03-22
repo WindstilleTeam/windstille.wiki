@@ -55,14 +55,12 @@ This text gives a quick introduction to Squirrel, its not meant to be complete, 
 
 ## Tables
 
-<<note>>
-What about key names that contain a space?
-<</note>>
+> What about key names that contain a space?
 
     tbl <- {
        key1 = "value1",
-       key2 = "value2",  
-       key3 = "value3" 
+       key2 = "value2",
+       key3 = "value3"
     }
 
     if ("key1" in tbl) {
@@ -122,4 +120,3 @@ Squirrel doesn't support real namespaces, but they can be easily faked with tabl
     function your_namespace::func() {
       // do something
     }
-

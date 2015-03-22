@@ -1,6 +1,4 @@
-<<note>>
-TODO: create some more examples such as explosins, water and stuff like that.
-<</note>>
+> TODO: create some more examples such as explosins, water and stuff like that.
 
 Particle systems, as currently implemented in Windstille, consists of two main sub parts, a drawer object and a distribution object. The drawer gets the particles position and parameter and draws it, while the distribution is used to spawn the particles. Distributions are geometric shapes like lines, rectangles or circles.
 
@@ -26,9 +24,7 @@ Draws a line from the current particle position to the position the particle had
 
 ## Distribution
 
-<<note>>
-In source code Distribution is currently called Randomizer, this needs to be cleaned up.
-<</note>>
+> In source code Distribution is currently called Randomizer, this needs to be cleaned up.
 
 The Distribution object decides at which position the next Particle should be spawned. In most cases the distribution object defines a geometric shape in which new Particles get created.
 

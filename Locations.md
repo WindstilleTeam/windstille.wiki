@@ -15,9 +15,7 @@ A virtual reality training simulation.
 
 ### Street / roof tops
 
-<<note>>
-Maybe we will have a sector that just represents walking about the city? I don't know.
-<</note>>
+> Maybe we will have a sector that just represents walking about the city? I don't know.
 
 ### Bar
 

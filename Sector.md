@@ -1,6 +1,4 @@
-<<note>>
-The sector format has changed a bit so this document is out of date, see `data/sectors/trainstation/trainstation.wst`.
-<</note>>
+> The sector format has changed a bit so this document is out of date, see `data/sectors/trainstation/trainstation.wst`.
 
 A Sector is a single room or scene.
 
@@ -19,9 +17,7 @@ Absolute syntax is currently not supported, syntax should likely follow HTML lik
 
 ## Units
 
-<<note>>
-The pixel image value is subject to change, will likely end up as\\ 128 pixel == 1 meter.
-<</note>>
+> The pixel image value is subject to change, will likely end up as\\ 128 pixel == 1 meter.
 
 * Blender Export Script: 1 meter == 2 blender units
 * Pixel Images: 1 meter == 64 pixel
