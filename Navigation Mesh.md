@@ -67,7 +67,7 @@ An segment or edge is an object connecting two nodes. Segments can have properti
 
 ## Segment Positon
 
-The <<class>>SegmentPosition<</class>> is used to connect to the graph and move around on it.
+The `SegmentPosition` is used to connect to the graph and move around on it.
 
 ## Functions
 

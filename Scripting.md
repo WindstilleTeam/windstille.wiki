@@ -1,6 +1,6 @@
 > Needs update, specifically on how script functions get exported, on how scripts related to sectors, levels or dialog and on what scripting is used for.
 
-Windstille uses [[http://www.squirrel-lang.org/|Squirrel]] for scripting. The full source code of it is included within the `external/SQUIRREL2/` subdirectory of Windstille's source and it is automatically built into the game. The <<class>>ScriptManager<</class>> is for most part responsible for actually running scripts.
+Windstille uses [[http://www.squirrel-lang.org/|Squirrel]] for scripting. The full source code of it is included within the `external/SQUIRREL2/` subdirectory of Windstille's source and it is automatically built into the game. The `ScriptManager` is for most part responsible for actually running scripts.
 
 C++ functions are exposed to scripts via the interface in the `scripting/` subdirectory. Miniswig, found in the `tools/miniswig` subdirectory, is a tool that creates wrapper functions to allow the interface functions to be called from squirrel. If you have bison and flex installed then miniswig will be built automatically and any changes you make to the scripting interface will automatically be added to the wrapper functions when you execute scons.
 
@@ -52,7 +52,7 @@ The `walkto()` instructions gives the character object the task to reach the giv
 
 ## Trigger Functions
 
-Some game objects such as <<class>>Trigger<</class>> allow users to define callbacks. The callback is the name of a function that is defined in the sectors `init-script` and it will be evaluated in the VM created by `init-script`. Note that trigger scripts must always return and never suspend the VM. Functionality for spawing new background scripts might be added later.
+Some game objects such as `Trigger` allow users to define callbacks. The callback is the name of a function that is defined in the sectors `init-script` and it will be evaluated in the VM created by `init-script`. Note that trigger scripts must always return and never suspend the VM. Functionality for spawing new background scripts might be added later.
 
 ## Types of Scripting
 
