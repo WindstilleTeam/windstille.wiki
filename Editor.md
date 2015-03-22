@@ -4,13 +4,13 @@ Full sandbox seemed to troublesome to actually implement, so it was skipped for 
 
 The Windstille Editor will follow a sandbox model. The engine shall be flexible enough that it can run inside the editor and be manipulated. For this to work the engine must first be cleaned up enough so that it can be wrapped up into a GtkWidget. The goal of going sandbox is to reduce code duplication and allow direct jumps into and out of the game.
 
-== Interface
+## Interface
 
 <<thumbnail src="editor.png">>
 
 The basic interface will be similar to that of other game editor such as SuperTux or Pingus. One notable exception is how the objects are organized, instead of a flat list, each object will have a parent object. Which allows both the grouping of objects as well as easier reuse of previous build objects (e.g. a train could be used in multiple sectors).
 
-== Object Grouping / TreeView
+## Object Grouping / TreeView
 
 <<note>>
 A Blender-like tree based Outliner proved to hard to use, due to the high object count, so the editor did fell back to a simple layered model, which seems good enough. Object parenting is provided as well.
@@ -22,7 +22,7 @@ The way objects connect to each other is represented in a simple tree, comparabl
 
 In addition to just the structure, the TreeView will also provide ways to manipulate the object sorting, parenting as well as simply properties, like visibilty.
 
-=== Example
+### Example
 
 Type | Name |  Visible 
 * (sector) | Sector | [X]
@@ -35,7 +35,7 @@ Type | Name |  Visible
 *** (rail) | Column [ ]
 *** (gradient) | Background [ ]
 
-== Property Editor
+## Property Editor
 
 The property editor will allow the manipulation of all of the objects properties:
 
@@ -44,18 +44,18 @@ The property editor will allow the manipulation of all of the objects properties
 * animation speed
 * ...
 
-== Navigation Graph
+## Navigation Graph
 
 While the navigation graph is seen as a single thing from the game code, in the editor it should likely be build out of smaller segments, thus allowing to parent it to moving objects and such.
 
-== Toolkit
+## Toolkit
 
 The editor will likely be based on Gtkmm.
 
-== Flexlay
+## Flexlay
 
 [[http://flexlay.berlios.de/|Flexlay]] is the old Windstille editor and so far still somewhat functional for the current tile based maps. 
 
-== Animation
+## Animation
 
 For animation there needs to be a widget that can edit the abstract curves, as well as handling of animation paths directly in the Sector itself.

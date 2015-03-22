@@ -4,6 +4,6 @@
 * armor/player icon
 * map/radar
 
-== Weapon Select ==
+## Weapon Select ==
 
 http://windstille.berlios.de/images/weaponitemselect.jpg

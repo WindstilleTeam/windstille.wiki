@@ -1,6 +1,6 @@
 Windstille takes place in a planetary system some lightyears away from earth. The system contains three habitable planets along with numerous moons and other planets.
 
-== Ensani
+## Ensani
 
 <<thumbnail src="planet_ensani.jpg">>
 
@@ -8,7 +8,7 @@ A huge gas giant around which circle numerous smaller moons, one of which Nugani
 
 Balloon stations exist in the upper athmosphere of Ensani and provide room for a few thousands collonist.
 
-== Nugani
+## Nugani
 
 A moon around the large gas Ensani, a relativly cold place, kept warm mostly through tidal heating, which in turn is the cause of plenty of earth quakes and other geological activity. It is inhabited by the second wave of collonist that didn't make it to Central.
 
@@ -24,7 +24,7 @@ Cargo gets moved around by a underground tunnel system. From city to city normal
 
 Small drones are used for close up surveillance.
 
-== Central
+## Central
 
 <<thumbnail src="planet_central.jpg">>
 
@@ -34,7 +34,7 @@ The first wave of collonist landet here and has since then kept a tight grip on 
 
 As the amount of habitatable land is rather small, cities are huge and crowded.
 
-== Hoti
+## Hoti
 
 <<thumbnail src="planet_hoti.jpg">>
 

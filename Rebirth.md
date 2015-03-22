@@ -4,13 +4,13 @@ The following text is written by Grumbel.
 
 Windstille has been in development for a long long time. However not all things went smoothly, so development died down more then a few times. So time to document a few things that went wrong in the past and how I intend to fix them.
 
-== Wiki
+## Wiki
 
 While Wikis are nice for some things, they can easily clog up with way to much redundant garbage if they aren't maintained properly. The user editability also leads to plenty of pointles discussion. To cut the noise down, to make it easier to reorganize things, to make it easier backup things and to make things less maintainance intensive, the Wiki got moved into SVN and is now generated offline.
 
 If people want to discuss the content of the Wiki they shall use the [[About | mailing list]] or [[About | IRC]].
 
-== Tilemaps
+## Tilemaps
 
 While tilemaps are a classic building block of 2D games, they just didn't work out for what I had in mind. There is to much flexibility that is lost due to them and there are quite a few things that are made much harder, like slopes, AI reactions to the environment, etc.
 
@@ -20,7 +20,7 @@ Some code for this is in place and availabe in a test application, it is not hoo
 
 Some support for Tilemaps might be kept, since they are somewhat useful to get a base graphics done. However its not clear if real tilemaps will be keep or just some surfaces that can be docked together.
 
-== Vertex Animation
+## Vertex Animation
 
 <<note>>
 For the time being we might stick with Vertex animation, since they already work, but bone based animation is really the target.
@@ -28,11 +28,11 @@ For the time being we might stick with Vertex animation, since they already work
 
 Vertex animation looked like and easy target and it kind of was, we have them implemented in the game. However the size of the files grew quicker then expected and a lot of flexibility is lost with vertex animation (i.e. no easy way to change clothes, no easy way to seperate animation from the mesh, etc.). Bone based animations are needed.
 
-== Story
+## Story
 
 To much time was wasted on discussion about backstory and stuff and to little with things that could be turned into actual gameplay. A prototype level that demonstrates dialog and overall gameflow is therefore a priority. 
 
-== Dialog
+## Dialog
 
 Windstille currently has a JRPG like dialog system, that presents a portrait along with text. It sort of works, but creates a very blocking experience. One of the goals of Windstille is to be as non-blocking as possible, meaning that you shouldn't be forced to click on people and then wait for the talk to finish, instead dialog should be more natural and for example be initiated by NPCs automatically. Dialog should also be focused on allow voice acting later one, which JRPG style systems are terrible at.
 
@@ -42,7 +42,7 @@ Conversation, aka answering to dialog, is currently done by a system similar to 
 
 Another issue with Dialog is scripting, current dialog is heavily scripting based, for longer dialogs this is impractical, a system similar to Adonthell shall be used, i.e. an aproach based on data (s-expr files), not on script code. Scripting will be done via hooks in the data.
 
-== Editor
+## Editor
 
 Flexlay, while usable and working, is based on an old version of ClanLib. This isn't all that good in the long run, since it limits the GUI quite a bit. Current plan is to rewrite the [[Editor]] and make a sandbox editor based on Gtkmm, that will allow to edit the levels in engine itself.
 
@@ -50,12 +50,12 @@ Flexlay, while usable and working, is based on an old version of ClanLib. This i
 
 In the past there was some confusion what the final goal actually is, to get this sorted out development shall focus on developing prototypes of key game mechanics and plenty of sketches of location.
 
-== Navigation Mesh
+## Navigation Mesh
 
 The [[Navigation Mesh]] Prototype should demonstrate the concept of the navigation mesh level layout and demonstrate actions like jumping,
 ledge grabbing, etc. performated on the mesh.
 
-== Shooting
+## Shooting
 
 The shooting test shall demonstrate the shooting, the aiming with
 laser pointer, as well as flamethrower action.

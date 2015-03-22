@@ -23,7 +23,7 @@ Controls in general should be context sensitive meaning there don't necessarily 
 
 Controlls for powersuit and non-powersuit mode will be rather similar, except some details.
 
-== Human without gun ==
+## Human without gun ==
 
 * left/right: walk to the left or right
 * down: duck
@@ -35,7 +35,7 @@ Controlls for powersuit and non-powersuit mode will be rather similar, except so
 * aim: draw gun
 * pda: show PDA
 
-== Human with gun and aiming ==
+## Human with gun and aiming ==
 
 * left/right: retreat or walk forward without turning around
 * up/down: aim up or down
@@ -43,11 +43,11 @@ Controlls for powersuit and non-powersuit mode will be rather similar, except so
 * primary: reload
 * tertiary: throw granate
 
-== Additional 'modeless' Controls ==
+## Additional 'modeless' Controls ==
 
 * start/pause: pauses the game and shows the options menu (fullscreen/window mode, etc.)
 
-== Open Questions ==
+## Open Questions ==
 
 * Should drawing the weapon be a push&hold or a toggle? => should be configurable
 * What about Turrican-style surround shooting? => can be done via aiming

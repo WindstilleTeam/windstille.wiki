@@ -43,7 +43,7 @@ A Navigation Mesh is a graph and consists of edges and nodes, the file that is u
      )
     )
 
-== Node
+## Node
 
 A node is an object that has a `position` and an `id` by which it can be identified, in addition it shall have a symbolic `name` by which scripts can access and manipulate it.
 
@@ -54,7 +54,7 @@ A node is an object that has a `position` and an `id` by which it can be identif
       Vector2f pos;  // position in the world
     };
 
-== Segmet / Edge
+## Segmet / Edge
 
 An segment or edge is an object connecting two nodes. Segments can have properties, which is currently implemented as bitmask.
 
@@ -65,11 +65,11 @@ An segment or edge is an object connecting two nodes. Segments can have properti
       uint32 properties; // list of properties
     };
 
-== Segment Positon
+## Segment Positon
 
 The <<class>>SegmentPosition<</class>> is used to connect to the graph and move around on it.
 
-== Functions
+## Functions
 
 Functions that can be applied to the navigation mesh include:
 

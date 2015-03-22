@@ -8,17 +8,17 @@ The game will be designed around a current day dual analog gamepad such as can b
 * directional pad
 * rumble support
 
-== Analogsticks
+## Analogsticks
 
 * Left Analogstick: Navigate, run, climb, etc.
 * Right Analogstick: Aim the weapon or look around
 
-== Analog Trigger
+## Analog Trigger
 
 * Left Trigger: draw gun(?)
 * Right Trigger: shoot (variable pressure for flamethrower)
 
-== Face Button
+## Face Button
 
                             ___ [ interact ]
                       ,--. /

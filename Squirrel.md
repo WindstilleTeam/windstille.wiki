@@ -3,7 +3,7 @@ This text gives a quick introduction to Squirrel, its not meant to be complete, 
 * [[http://squirrel-lang.org/doc/squirrel2.html | Squirrel Reference Manual ]]
 * [[http://squirrel-lang.org/doc/sqstdlib2.html | Squirrel Standard Library ]]
 
-== Declaration
+## Declaration
 
     // Creates a new entry in the roottable
     a <- 5;
@@ -15,7 +15,7 @@ This text gives a quick introduction to Squirrel, its not meant to be complete, 
       // do stuff
     }
 
-== Functions
+## Functions
 
     // Anonymous functions
     function() {
@@ -26,7 +26,7 @@ This text gives a quick introduction to Squirrel, its not meant to be complete, 
       // do stuff
     }
 
-== Array
+## Array
 
     arr = [1,2,3,4];
     arr[2];    // -> 3
@@ -53,7 +53,7 @@ This text gives a quick introduction to Squirrel, its not meant to be complete, 
       print(val);
     }
 
-== Tables
+## Tables
 
 <<note>>
 What about key names that contain a space?
@@ -81,7 +81,7 @@ What about key names that contain a space?
        print("\n");
     }
 
-== Classes
+## Classes
 
     class Foobar {
       static static_variable = 5;
@@ -102,7 +102,7 @@ What about key names that contain a space?
 
     obj <- Foobar()
 
-== Looping
+## Looping
 
     for(local i = 0; i < 10; ++i) {
        print(i);
@@ -113,7 +113,7 @@ What about key names that contain a space?
       // ...
     }
 
-== Namespaces
+## Namespaces
 
 Squirrel doesn't support real namespaces, but they can be easily faked with tables.
 

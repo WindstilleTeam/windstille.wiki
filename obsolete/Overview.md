@@ -10,7 +10,7 @@ explorable without the suit. In both modes the player will be able to
 use weapons, in the former however much less often then in the later.
 
 
-== Story ==
+## Story ==
 
 The game takes place in the distant future when mankind has developed
 faster than light travel and began colonizing the galaxy, building up
@@ -20,7 +20,7 @@ struggling for survival. The game starts of in the later kind. Where
 the player takes the role of a yet nameless mercenary which is trying
 to make a living on one of those planets. See [[Plot]].
 
-== Engine and Graphics ==
+## Engine and Graphics ==
 
 The engine is coded in C++ and uses ClanLib. It currently works in
 800x600 by using OpenGL. Tiles come currently in 64x64 and there is a
@@ -31,7 +31,7 @@ Flexlay, that however would need quite a bit additional work. There
 are 3D models for the powersuit and the hero without the suit.
 
 
-== Missing Pieces ==
+## Missing Pieces ==
 
 Basically most parts of the gameplay are missing, there is no real
 collision detection in place, there has been zero work on the human
@@ -40,7 +40,7 @@ redone from scratch. There is some scripting support in place, however
 that is based on Ruby and should be replaced with Squirrel
 
 
-== Milestone 1 Goals ==
+## Milestone 1 Goals ==
 
 The goals for the first Milestone would be:
 
@@ -55,7 +55,7 @@ The goals for the first Milestone would be:
 * some more info is available at:
 ** [[http://windstille.berlios.de|Official Webpage]] (information on the official webpage however might be outdated and inaccurate)
 
-== Game Mechanics ==
+## Game Mechanics ==
 
 When without the powersuit you can:
 
@@ -82,7 +82,7 @@ Powersuit:
 * shoot
 * IR-vision
 
-== Weapons ==
+## Weapons ==
 
 * without the powersuit you carry a normal projectile based handgun
 * when with the powersuit you carry a multi-functional blaster, possible modes: plasma balls, laser, shild

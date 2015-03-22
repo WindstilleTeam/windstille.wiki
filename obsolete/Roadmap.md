@@ -29,6 +29,6 @@ The following items can be implemented basically as soon as somebody finds the t
 * add support for carring and stacking boxes
 * add support for multi-layer playfields (ie. rooms that you can enter, which cause the wall to fade away)
 
-== Releases == 
+## Releases == 
 
 Release 1.0.0 should be a fully playable and complete version, releases before that should be playable as well and should contain at best a self contained story. Development releases/technical previews should be seperated from the playable released and should provide a special interface which lets you select level, intros, etc. The init/intro screen should show that the current version is not playable.

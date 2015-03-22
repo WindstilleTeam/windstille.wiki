@@ -2,44 +2,44 @@ Windstille will have basically two kinds of areas, one is the city, in which one
 
 The outdoor areas will mostly feature powersuit gameplay and revolve around mines, cave and other underground locations that will allow some room for vertical exploration.
 
-== VR Training
+## VR Training
 
 A virtual reality training simulation.
 
 * used for the optional opening tutorial
 * provides a number of sub rooms to allow the player to train all kinds of stuff
 
-== City
+## City
 
-=== Jane's apartment
+### Jane's apartment
 
-=== Street / roof tops
+### Street / roof tops
 
 <<note>>
 Maybe we will have a sector that just represents walking about the city? I don't know.
 <</note>>
 
-=== Bar
+### Bar
 
 Used for meeting some of the characters, perhaps you may go here for jobs, or whatever.
 
-=== Train station
+### Train station
 
 <<thumbnail src="location_trainstation.jpg">>
 
 The Train station will be one of the main ways to move around in the city or between different cities.
 
-=== Shuttle port
+### Shuttle port
 
 Where you get on shuttles to take you away from the city
 
-== Forest
+## Forest
 
-=== Above ground
+### Above ground
 
 Will contain trees, and maybe some swamp or something too. The idea seems to be that on the forest surface your enemies are the local wildlife, not humans or aliens or whatever. The final boss is a huge spider (though they could be put below ground, see below)
 
-=== Underground
+### Underground
 
 Both man made mines and natural caves. Quite possibly it will contain some robots of various sorts for bad guys, perhaps also spiders.
 

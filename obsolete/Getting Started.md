@@ -1,12 +1,12 @@
 To get Windstille up and running you basically need these things:
 
-== Subversion ==
+## Subversion ==
 
 http://subversion.tigris.org/
       
 Description: A compelling replacement for CVS
 
-== ClanLib 0.7 SVN  Version ==
+## ClanLib 0.7 SVN  Version ==
 
 It is available via:
 
@@ -14,7 +14,7 @@ It is available via:
 
 This is required by the Flexlay level editor but not by Windstille itself. ClanLib itself also needs some additional libraries and programs to compile like pkg-config, libjpeg, libpng, libvorbis and some other things, however all those should come with your distro, so it shouldn't be to much trouble to install them. Check the [[http://www.clanlib.org/subversion.html|Official ClanLib Webpage]] for details.
 
-== Flexlay SVN Version - Windstille's Level Editor ==
+## Flexlay SVN Version - Windstille's Level Editor ==
 
 Flexlay is the editor that is used for Windstille, it is not required to run Windstille, but if you want to help develop it might prove rather useful, so it's recommended that you get it, it requires:
 
@@ -29,7 +29,7 @@ You can get it via:
 
 Check the [[http://flexlay.berlios.de/|Official Flexlay Webpage]] for details.
 
-== Windstille SVN Version ==
+## Windstille SVN Version ==
 
 Dependencies:
 

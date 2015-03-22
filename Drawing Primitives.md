@@ -4,7 +4,7 @@ Shall we use Vector2f or Vector3f? Later one would allow to make better and clea
 
 Windstille uses a ortogonal projection, meaning everything in the game will have a flat 2D look. Multiple layers scrolling at different speeds will be allowed to give a scene a sense of depth. Most non-animated objects in Windstille will be represented by simple 2D sprites,  while animated objects, like humans, robots or vehicles will be represented by 3D objects.
 
-== Sprite
+## Sprite
 
 Simple rectangular sprite that is rotabable and scaleable.
 
@@ -14,7 +14,7 @@ Simple rectangular sprite that is rotabable and scaleable.
       float    scale;
     }
 
-== Simple Quad
+## Simple Quad
 
 Same as sprite, except that its four vertices can be moved
 independently around.
@@ -23,7 +23,7 @@ independently around.
       Vector2f position[4];
     }
 
-== Textured Quad
+## Textured Quad
 
 A quad that is filled with a repeating textured.
 
@@ -35,7 +35,7 @@ A quad that is filled with a repeating textured.
       Vector2f texture_offset;
     }
 
-== Rope
+## Rope
 
 A series of points that is connected by a thick textured line to
 represent ropes or pipes. Begin/end could use seperate textures.
@@ -45,7 +45,7 @@ represent ropes or pipes. Begin/end could use seperate textures.
       float    thickness;
     }
 
-== Group
+## Group
 
 Groups allow docking multiple primitives together.
 
@@ -55,7 +55,7 @@ Groups allow docking multiple primitives together.
       float scale;
     }
 
-== Sprite3D
+## Sprite3D
 
 Draws a 3d model exported from Blender on screen.
 

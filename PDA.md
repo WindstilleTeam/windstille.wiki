@@ -10,13 +10,13 @@ When not in use the PDA should be in small form at the edge of the screen to pro
 
 The PDA shall also act as communicator to call remote characters, the shuttle, the base or other services. 
 
-== Dialog Log
+## Dialog Log
 
-== Communication/Phone
+## Communication/Phone
 
-== Quest Log
+## Quest Log
 
-== Automap
+## Automap
 
-== Library
+## Library
 

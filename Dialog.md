@@ -13,7 +13,7 @@ In terms of story the dialog will follow more along the lines of adventure games
 
 Another thing to consider is that dialog thus basically turns into a branching cutscene, instead of a series of text boxes, thus it would be nice to formalize these cutscenes and turn them into sexpr data instead of squirrel script. Not sure if that is a good idea.
 
-== Scripting Syntax
+## Scripting Syntax
 
 <<note>>
 Random syntax scribble, not to be taken serious at this point.

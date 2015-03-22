@@ -44,7 +44,7 @@ Some notes about nameing convention:
 * files are named after the class they contain, but lowercased (i.e. drawing_manager.hpp for DrawingManager)
 * include guards defines are HEADER_WINDSTILLE_//DIRECTORY//_//FILENAME//
 
-== Other things
+## Other things
 
 * external libraries go to `external/` not into the `src/` directory
 * code that can be reused by other projects (lisp, tinygettext, ...) shall be moved to `external/`

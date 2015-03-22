@@ -14,19 +14,19 @@ The plan is that scripts can then be associated with these .wst sectors, or inde
 * to control dialog with NPCs
 * to control when and where new information is provided to the player
 
-== Environments
+## Environments
 
 There are currently two environments in which scripts can be evaluated. These different environments ensure that scripts do not polute the global namespace and that they are cleanly seperated.
 
-=== Global Environment
+### Global Environment
 
 The global environment contains all the native Squirrel functions, exported C++ functions as well as things defined in global scripts. It is currently used only for `data/scripts/windstille.nut`. It also contains the `objects` table which contains all the objects in the current sector.
 
-=== Child Environment
+### Child Environment
 
 Each script that is started from a `.wst` file is a child to the global environment, meaning all functions not defined in the child environment will be looked up in the global environment. Newly defined functions and variables will stay local to the single script.
 
-== Basic Script
+## Basic Script
 
 A basic script should contains currently two functions, `init()` and `run()`, new functions might be added later. The functions need not to be defined, so leaving them out when they are not needed is ok. However no code should be placed outside of these function, since it will screw things up when the script is run multiple times.
 
@@ -42,7 +42,7 @@ Global scripts are directly evaluted in the global environment and thus don't ne
       // The run() section is called on each run of the script
     }
 
-== Script Suspend/Wakeup
+## Script Suspend/Wakeup
 
 Scripts can be suspended an resumed at a later point, a very simple use case would be:
 
@@ -52,11 +52,11 @@ Scripts can be suspended an resumed at a later point, a very simple use case wou
 
 The `walkto()` instructions gives the character object the task to reach the given location, installs a wake-up signal and then suspends the script. When the character reaches its target it fires a wake-up signal which in turn then wakes up the script and continues with the `say()` instruction.
 
-== Trigger Functions
+## Trigger Functions
 
 Some game objects such as <<class>>Trigger<</class>> allow users to define callbacks. The callback is the name of a function that is defined in the sectors `init-script` and it will be evaluated in the VM created by `init-script`. Note that trigger scripts must always return and never suspend the VM. Functionality for spawing new background scripts might be added later.
 
-== Types of Scripting
+## Types of Scripting
 
 * interaction/event scripts: scripts that are triggered when the user looks/uses/talks to an object or character
 * background scripts: scripts that control background animation or events in the scene
@@ -64,13 +64,13 @@ Some game objects such as <<class>>Trigger<</class>> allow users to define callb
 
 Trouble: scripts are not limited to a single entity, thus multiple scripts might want to access the same entity at the same time.
 
-== Export Objects to Squirrel
+## Export Objects to Squirrel
 
 Currently objects get exported into the table `objects` in Squirrel, so if a object has the name `(name "Painting1")` it is accessible as `objects.Painting1`. Its not quite clear if that is the right way to do it or if it shouldn't be handled via handles/accessors instead, i.e. `painting = get_object("Painting1")`. One reason is that it would limit the export objects to only those that are actually needed and another is that it would make the exporting more clear in the code. For normal usage one would likely do it 'accessor-style' anyway, i.e. `bob = objects.bob` to not have write the whole `objects...` things.
 
 One disadvantage is that objects would no longer be equal, if one does `get_object("bob")` twice the resulting Squirrel object is different, while the C++ one is the name. Not sure if that is important enough to matter.
 
-== Background AI Scripts
+## Background AI Scripts
 
 <<note>>
 Just an unfinished idea, not sure if and how exactly it can be implemented.
@@ -110,7 +110,7 @@ So far so good, with the current scripting engine that should already work fine.
 
 This might work for such a simple script, but it not quite clear if and how this would work in more complex situations, say when multiple characters are involved in a background script and how exactly the background script can be resumed at the exact right spot. Its also not clear if lock() and unlock() should be explicit calls or if certain functions should have automatic priority over other things.
 
-== Syncronisation
+## Syncronisation
 
 <<note>>
 Random idea, not sure how to implement or if at all
@@ -147,7 +147,7 @@ Current scripting handles sequential events just fine, but how to handle multipl
        jane_script.wakeup();
     }
 
-== VM Serialization
+## VM Serialization
 
 Serialization of the VM is needed so that a savegame can continue at exactly the same point where it left. This however doesn't seem to be nativly supported by Squirrel. See this [[http://squirrel-lang.org/forums/thread/691.aspx | forum discussion]] or this [[http://squirrel-lang.org/forums/thread/1213.aspx | forum discussion]].
 

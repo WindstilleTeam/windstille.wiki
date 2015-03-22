@@ -5,7 +5,7 @@ Needs more focus on highlight, color and light layers. Some other stuff should b
 
 To bring images on screen you have to execute drawing operations. There are several different types of drawing operations. Each of them depend on a number of parameters.
 
-== Common Parameters
+## Common Parameters
 
 These parameters are used for all drawing operations
 
@@ -13,18 +13,18 @@ These parameters are used for all drawing operations
 * Color -- the color is multiplied with each pixel that is drawn
 * blend_sfactor, blend_dfactor -- factors that are used for blending pixels with alpha values on screen (see glBlendFunc for details)
 
-== Text
+## Text
 
 Writes text on the screen. Parameters:
 
 * Font -- The font that is used to write the characters (the font has additional attributes like color of the text)
 
-== Surface
+## Surface
 
 Draws a 2d bitmap (called Surface) on screen. Parameters:
 * Surface -- a pointer to a surface (a surface contains the opengl texture handle and uv coordinates)
 
-== VertexArray
+## VertexArray
 
 <<note>>
 VertexArray is currently one of the main bottlenecks of Windstille, recreating it on every draw is way to expensive, an object that can be reused should be used instead.
@@ -66,15 +66,15 @@ So we factor out the modelview and color+blendfunctions used in DrawingRequests 
 
 The current graphics engine works by using three layers, to each of the layers you can draw independly. They are only later down the pipeline flushed down to the screen. The multiple layers are necessary for once to properly sort the graphics and secondly they are needed to create certain effects. The layer are:
 
-== Color Layer
+## Color Layer
 
 This is a normal layer, it contains just good old graphics as you would expect and is drawn as if you would draw directly to the screen.
 
-== Light Layer
+## Light Layer
 
 This layer specifies which areas of the screen are visible and which aren't. At start everything is invisible (black), to make stuff visible one uses white. One can also use other colors, red, green, etc. The light layer is later multiplied with the color layer, thus everything that is black (0) gets blended out and everything else gets lit by the color found in the light layer. Drawing to this layer should almost always happen via additive blending.
 
-== Highlight Layer
+## Highlight Layer
 
 The highlight layer is drawn ontop of the light layer, it is meant for lense-flares, glows and other effects that should be 100% visible all of the time and not covered by the light-layers shadow. It is the same as the color layer, only that the light layer doesn't get multiplied with it. Drawing should again be happening mostly additive, since thats gets closest to how real light acts.
 

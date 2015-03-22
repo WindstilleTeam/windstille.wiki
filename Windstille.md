@@ -2,7 +2,7 @@ Windstille has the goal to create a 2D action adventure.
 
 * [[Rebirth]]
 
-== Plot/Story
+## Plot/Story
 
 * [[Backstory]]
 * [[Characters]]
@@ -12,7 +12,7 @@ Windstille has the goal to create a 2D action adventure.
 * [[Locations]]
 * [[Missions]]
 
-== Engine
+## Engine
 
 * [[Coding style]]
 * [[Debug]]
@@ -26,7 +26,7 @@ Windstille has the goal to create a 2D action adventure.
 * [[Animation]]
 * [[Input]]
 
-== Game Mechanics
+## Game Mechanics
 
 * [[Controls]]
 * [[Actions]]
@@ -34,11 +34,11 @@ Windstille has the goal to create a 2D action adventure.
 * [[Weapons]]
 * [[Fighting]]
 
-== Editor
+## Editor
 
 * [[Editor]]
 
-== File Formats
+## File Formats
 
 * [[Sector]]
 * [[Blender]]
